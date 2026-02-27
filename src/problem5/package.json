@@ -1,0 +1,38 @@
+{
+  "name": "problem5-crud-server",
+  "version": "1.0.0",
+  "description": "A CRUD API server built with Express.js and TypeScript",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "nodemon --exec ts-node src/app.ts",
+    "test": "jest --verbose --forceExit",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist data"
+  },
+  "keywords": [
+    "express",
+    "typescript",
+    "crud",
+    "api"
+  ],
+  "author": "ducnmm",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.5",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
